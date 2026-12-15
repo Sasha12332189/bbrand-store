@@ -1,0 +1,9 @@
+{
+  "name": "shop-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs && npx --yes serve dist -l 8080"
+  }
+}

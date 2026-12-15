@@ -1,0 +1,17 @@
+{
+  "slug": "demo-khudi-oversize",
+  "title": "Худі oversize Essentials чорне",
+  "price": 1299,
+  "oldPrice": 1690,
+  "sizes": "S, M, L, XL",
+  "category": "odiah",
+  "olx": "",
+  "description": "Це демонстраційний товар. Він зникне автоматично, щойно ви додасте перший справжній товар через Telegram-бота.\n\nРеальні фото, оригінальна упаковка. Відправка Новою Поштою в день замовлення.",
+  "images": [
+    "1.svg"
+  ],
+  "sold": false,
+  "demo": true,
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+}
