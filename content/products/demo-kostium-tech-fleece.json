@@ -1,0 +1,18 @@
+{
+  "slug": "demo-kostium-tech-fleece",
+  "title": "Спортивний костюм Nike Tech Fleece",
+  "price": 2800,
+  "oldPrice": null,
+  "sizes": "S, M, L, XL",
+  "category": "odiah",
+  "olx": "",
+  "description": "Це демонстраційний товар — він зникне автоматично, щойно ви додасте перший справжній товар через Telegram-бота.\n\nРеальні фото, акуратне пакування. Відправка Новою Поштою в день замовлення.",
+  "images": [
+    "1.svg",
+    "2.svg"
+  ],
+  "sold": true,
+  "demo": true,
+  "createdAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}
