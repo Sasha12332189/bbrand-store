@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sasha12332189.github.io/bbrand-store/sitemap.xml
